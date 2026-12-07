@@ -16,6 +16,8 @@ flowchart LR
     CHG --> REP["Reports<br/>2 saved charts"]
 ```
 
+![Lab 4 architecture diagram](lab4-servicenow-architecture-diagram.png)
+
 ## 1. Incident lifecycle — INC0010001
 
 - **Caller:** Abel Tuter · **Category:** Software / Application Error · **Short description:** "Outlook cannot connect to server"
